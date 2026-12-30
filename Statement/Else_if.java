@@ -1,6 +1,5 @@
 
 
-
 public class Else_if {
      public static void main(String[] args) {
         int a=78;
